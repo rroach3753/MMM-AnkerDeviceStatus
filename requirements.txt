@@ -1,7 +1,7 @@
-anker-solix-api @ git+https://github.com/thomluther/anker-solix-api.git@e2d106fdf41b1739ba4af87a238813eb640618db
+anker-solix-api @ git+https://github.com/thomluther/anker-solix-api.git@945a0f616a2098c3577ba2b8716d9ec849f3415b
 # Enforce locally tested runtime floors at least as strict as upstream metadata.
 aiohttp>=3.14.5
 aiofiles>=25.1.0
-cryptography>=51.0.0
+cryptography>=51.0.1
 paho-mqtt>=2.2.0
 python-dotenv>=1.2.4
