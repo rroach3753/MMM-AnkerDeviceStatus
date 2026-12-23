@@ -1,4 +1,4 @@
-anker-solix-api @ git+https://github.com/thomluther/anker-solix-api.git@945a0f616a2098c3577ba2b8716d9ec849f3415b
+anker-solix-api @ git+https://github.com/thomluther/anker-solix-api.git@ca48bba4330014610c9a7ed212f265de538d46c9
 # Enforce locally tested runtime floors at least as strict as upstream metadata.
 aiohttp>=3.14.5
 aiofiles>=25.1.0
